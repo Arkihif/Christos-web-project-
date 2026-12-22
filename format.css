@@ -1,6 +1,7 @@
 body  {
   background-color : white; 
   font-size : 20px;
+  margin : 30px;
 }
 
 h1 {
@@ -10,9 +11,21 @@ h1 {
   font-size : 36px;
 }
 
+h2 {
+  color : red;
+  text-allign : left;
+  font-family: Arial;
+  font-size : 28px;
+}
+
 p {
   font-family: Arial;
   text-allign : left;
+  font-size : 21px;
 }
 
-
+img {
+  width :  250px;
+  height : auto;
+  border-radius: 10px;
+}
