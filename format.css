@@ -1,11 +1,13 @@
 body  {
-  background : white; 
+  background-color : white; 
+  font-size : 20px;
 }
 
 h1 {
   color : red;
   text-allign : left;
   font-family: Arial;
+  font-size : 36px;
 }
 
 p {
