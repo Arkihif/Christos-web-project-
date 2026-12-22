@@ -1,12 +1,12 @@
-body {
-  background : blue;
-}
-
 h1 {
   color : red;
+  text-allign : left;
+  font-family: Arial;
 }
 
-
-
+p {
+  font-family: Arial;
+  text-allign : left;
+}
 
 
